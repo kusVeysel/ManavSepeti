@@ -39,6 +39,10 @@ const kullanicilariGetir = () => {
     return JSON.parse(localStorage.getItem("kullanicilar"));
 };
 
+//* Kullanıcı adları büyük/küçük harf duyarsız karşılaştırılır (Veysel = veysel = VEYSEL)
+const ayniKullaniciAdi = (a, b) =>
+    a.trim().toLocaleLowerCase("tr-TR") === b.trim().toLocaleLowerCase("tr-TR");
+
 const kenarlikRengi = (renk) => {
     document.getElementById("kullaniciadi").style.setProperty("border", `2px solid ${renk}`, "important");
     document.getElementById("sifre").style.setProperty("border", `2px solid ${renk}`, "important");
@@ -60,7 +64,7 @@ const giriscontrol = (kullaniciadi, sifre) => {
         return;
     }
 
-    const kullanici = kullanicilariGetir().find((k) => k.username === kullaniciadi.trim() && k.password === sifre);
+    const kullanici = kullanicilariGetir().find((k) => ayniKullaniciAdi(k.username, kullaniciadi) && k.password === sifre);
 
     if (kullanici) {
         toastr.success(`Hoş geldin ${kullanici.name}`, "Giriş başarılı");
@@ -124,7 +128,7 @@ const kayitol = () => {
 
     const kullanicilar = kullanicilariGetir();
 
-    if (kullanicilar.some((k) => k.username === username.value.trim())) {
+    if (kullanicilar.some((k) => ayniKullaniciAdi(k.username, username.value))) {
         toastr.error("Bu kullanıcı adı zaten alınmış");
         username.style.setProperty("border", `2px solid ${KIRMIZI}`, "important");
         return;

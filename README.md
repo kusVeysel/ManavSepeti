@@ -18,6 +18,14 @@ Manav Sepeti, JavaScript ile yazılmış mini bir meyve & sebze alışveriş sit
 |:---:|:---:|
 | ![Mağaza ana sayfası](screenshots/magaza.png) | ![Sebze filtresi, fiyata göre artan sıralama](screenshots/filtre.png) |
 
+<details>
+<summary><b>🖼️ Mağazanın tam sayfa görünümü (görmek için tıklayın)</b></summary>
+<br>
+
+![Mağazanın tam sayfa görünümü](screenshots/magaza_tam.png)
+
+</details>
+
 **🧺 Sepet & Sipariş**
 
 | Sepet | Siparişlerim |
