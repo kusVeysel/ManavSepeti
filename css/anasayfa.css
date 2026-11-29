@@ -1,0 +1,99 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background: #f3f7f1;
+}
+
+.ust-menu {
+    background: #1b4d20;
+}
+
+.hero {
+    background: linear-gradient(135deg, #2e7d32, #0b1f0d);
+    color: white;
+    padding: 45px 0;
+}
+
+.hero h1 {
+    font-weight: bold;
+}
+
+.hero-emoji {
+    font-size: 80px;
+}
+
+.filtre-kutu {
+    background: white;
+}
+
+.card {
+    border: none;
+}
+
+.urun-kart {
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.urun-kart:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.12) !important;
+}
+
+.urun-resim {
+    height: 170px;
+    object-fit: cover;
+    border-top-left-radius: 0.375rem;
+    border-top-right-radius: 0.375rem;
+}
+
+.kategori-rozet {
+    position: absolute;
+    top: 10px;
+    left: 10px;
+}
+
+.fiyat {
+    color: #2e7d32;
+    font-weight: bold;
+    font-size: 1.2rem;
+}
+
+.miktar-input {
+    max-width: 80px;
+}
+
+.sepet-resim {
+    width: 55px;
+    height: 55px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.bos-sepet {
+    font-size: 60px;
+}
+
+.tarif-kart {
+    cursor: pointer;
+}
+
+.tarif-kart img {
+    height: 130px;
+    object-fit: cover;
+}
+
+.tarif-adimlar {
+    white-space: pre-line;
+}
+
+footer {
+    background: #0b1f0d;
+    color: #aaa;
+}
+
+#toast-container.toast-top-right {
+    top: 70px;
+}

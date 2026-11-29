@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="tr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Manav Sepeti | Giriş</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/giris.css">
+    <link href="Toastr/toastr.min.css" rel="stylesheet" />
+</head>
+
+<body>
+    <span class="arka-emoji e1">🍎</span>
+    <span class="arka-emoji e2">🥕</span>
+    <span class="arka-emoji e3">🍉</span>
+    <span class="arka-emoji e4">🍅</span>
+    <span class="arka-emoji e5">🍌</span>
+
+    <div class="form-kart">
+        <div class="text-center">
+            <div class="logo">🍏</div>
+            <h1>Tekrar hoş geldin!</h1>
+            <p class="alt-baslik">Manav Sepeti hesabına giriş yap</p>
+        </div>
+
+        <div class="kutu">
+            <input type="text" id="kullaniciadi" placeholder=" " autocomplete="username">
+            <label for="kullaniciadi">Kullanıcı Adı</label>
+            <span class="ikon">👤</span>
+        </div>
+        <div class="kutu">
+            <input type="password" id="sifre" placeholder=" " autocomplete="current-password">
+            <label for="sifre">Şifre</label>
+            <button type="button" class="ikon goster-btn" onclick="sifreGoster('sifre', this)"
+                title="Şifreyi göster">👁️</button>
+        </div>
+
+        <div class="hatirla">
+            <div>
+                <input type="checkbox" id="benihatirla">
+                <label for="benihatirla">Beni hatırla</label>
+            </div>
+        </div>
+
+        <button class="ana-buton"
+            onclick="giriscontrol(document.getElementById('kullaniciadi').value,document.getElementById('sifre').value)">
+            Giriş Yap
+        </button>
+
+        <p class="alt-link">Hesabın yok mu? <a href="html/kayit.html">Hemen kayıt ol</a></p>
+    </div>
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="Toastr/toastr.min.js"></script>
+    <script src="app.js"></script>
+</body>
+
+</html>

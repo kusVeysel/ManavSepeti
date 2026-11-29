@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="tr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Manav Sepeti | Kayıt</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="../css/style.css">
+    <link href="../Toastr/toastr.min.css" rel="stylesheet" />
+</head>
+
+<body>
+    <span class="arka-emoji e1">🥦</span>
+    <span class="arka-emoji e2">🍊</span>
+    <span class="arka-emoji e3">🍐</span>
+    <span class="arka-emoji e4">🥒</span>
+    <span class="arka-emoji e5">🍑</span>
+
+    <div class="form-kart genis">
+        <div class="text-center">
+            <div class="logo">🧺</div>
+            <h1>Hesap oluştur</h1>
+            <p class="alt-baslik">Taze ürünlere bir adım uzaktasın</p>
+        </div>
+
+        <div class="row g-0 column-gap-3">
+            <div class="col-sm kutu">
+                <input type="text" id="isim" placeholder=" " data-uyari="Adınızı giriniz">
+                <label for="isim">İsim</label>
+            </div>
+            <div class="col-sm kutu">
+                <input type="text" id="soyisim" placeholder=" " data-uyari="Soyadınızı giriniz">
+                <label for="soyisim">Soyisim</label>
+            </div>
+        </div>
+
+        <div class="kutu">
+            <input type="text" id="kullaniciadi" placeholder=" " autocomplete="username"
+                data-uyari="Kullanıcı adınızı giriniz">
+            <label for="kullaniciadi">Kullanıcı Adı</label>
+            <span class="ikon">👤</span>
+        </div>
+
+        <div class="kutu">
+            <input type="email" id="email" placeholder=" " data-uyari="Emailinizi giriniz">
+            <label for="email">Email</label>
+            <span class="ikon">✉️</span>
+        </div>
+
+        <div class="row g-0 column-gap-3">
+            <div class="col-sm kutu">
+                <input type="tel" id="telefon" placeholder=" " data-uyari="Telefon numaranızı giriniz">
+                <label for="telefon">Telefon</label>
+                <span class="ikon">📱</span>
+            </div>
+            <div class="col-sm kutu">
+                <input type="password" id="sifre" placeholder=" " autocomplete="new-password"
+                    data-uyari="Şifrenizi giriniz">
+                <label for="sifre">Şifre</label>
+                <button type="button" class="ikon goster-btn" onclick="sifreGoster('sifre', this)"
+                    title="Şifreyi göster">👁️</button>
+            </div>
+        </div>
+
+        <button class="ana-buton" onclick="kayitol()">Kayıt Ol</button>
+
+        <p class="alt-link">Zaten hesabın var mı? <a href="../index.html">Giriş yap</a></p>
+    </div>
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="../Toastr/toastr.min.js"></script>
+    <script src="../app.js"></script>
+</body>
+
+</html>

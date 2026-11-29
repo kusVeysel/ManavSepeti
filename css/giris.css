@@ -1,0 +1,17 @@
+.hatirla {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 13px;
+    color: rgba(255, 255, 255, 0.7);
+    margin: -4px 0 18px;
+}
+
+.hatirla input {
+    accent-color: #66bb6a;
+    margin-right: 6px;
+}
+
+.hatirla label {
+    cursor: pointer;
+}
