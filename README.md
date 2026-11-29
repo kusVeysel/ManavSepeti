@@ -6,7 +6,7 @@ Manav Sepeti, JavaScript ile yazılmış mini bir meyve & sebze alışveriş sit
 
 ### ▶️ Çalıştırma
 
->[!CAPTION]
+>[!CAUTION]
 > **Veriler JSON üzerinden çekildiği için projeyi F5 ile değil, `index.html` dosyasını Alt + L + O (Open with Live Server) ile başlatın. Aksi takdirde ürünler gelmeyecektir.**
 
 1. `index.html` → **Hemen kayıt ol** ile hesap oluşturun.
