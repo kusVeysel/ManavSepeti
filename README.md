@@ -4,6 +4,32 @@ Manav Sepeti, JavaScript ile yazılmış mini bir meyve & sebze alışveriş sit
 
 Ürün verileri JSON dosyasından, yemek tarifleri ise [public-apis](https://github.com/public-apis/public-apis) listesinin **Food & Drink** bölümünde yer alan [TheMealDB](https://www.themealdb.com) API'sinden çekilmektedir.
 
+### 📸 Ekran Görüntüleri
+
+**🔐 Giriş & Kayıt**
+
+| Giriş | Kayıt |
+|:---:|:---:|
+| ![Giriş sayfası](screenshots/giris.png) | ![Kayıt sayfası](screenshots/kayit.png) |
+
+**🛒 Mağaza**
+
+| Ana sayfa | Kategori filtresi & sıralama |
+|:---:|:---:|
+| ![Mağaza ana sayfası](screenshots/magaza.png) | ![Sebze filtresi, fiyata göre artan sıralama](screenshots/filtre.png) |
+
+**🧺 Sepet & Sipariş**
+
+| Sepet | Siparişlerim |
+|:---:|:---:|
+| ![Sepet paneli](screenshots/sepet.png) | ![Sipariş geçmişi](screenshots/siparisler.png) |
+
+**🍲 Tarifler (TheMealDB API)**
+
+| Tarif listesi | Tarif detayı |
+|:---:|:---:|
+| ![Elma ile yapılan tarifler](screenshots/tarifler.png) | ![Tarif detayı](screenshots/tarif-detay.png) |
+
 ### ▶️ Çalıştırma
 
 >[!CAUTION]
@@ -68,6 +94,7 @@ MeyveSebzeAlisveris
 │   ├── giris.css        → Giriş sayfasına özel stiller
 │   └── anasayfa.css     → Mağaza stilleri
 ├── images               → Ürün görselleri
+├── screenshots          → README ekran görüntüleri
 └── Toastr               → Bildirim kütüphanesi
 ```
 
